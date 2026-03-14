@@ -1,0 +1,6 @@
+__pycache__/
+.env
+output/
+thumbnails/
+token.pickle
+client_secret.json
